@@ -1,0 +1,68 @@
+* {
+    background-color: #333;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    margin-top: 12%;
+    padding-left: 2rem;
+
+}
+
+
+.box {
+    background: teal;
+    width: 200px;
+    height: 200px;
+    position: relative;
+    animation-name: boxanimation;
+    animation-duration: 3s;
+    animation-iteration-count: 3;
+    animation-timing-function: ease-in-out;
+    animation-direction: normal;
+
+}
+
+@keyframes boxanimation {
+
+    from {
+        left: 0;
+        background: teal;
+        transform: rotate(360deg);
+    }
+
+    25% {
+        left: 1200px;
+        background-color: #ddd;
+        transform: rotate(0deg);
+
+        
+    }
+
+    50% {
+        left: 1200px;
+        background-color: #08e049d2;
+        transform: rotate(0deg);
+    }
+
+    55% {
+        left: 1200px;
+        background-color: #08e049d2;
+        transform: rotate(0deg);
+    }
+
+    75% {
+        left: 1200px;
+        background-color: #0b0fdbb9;
+        transform: rotate(0deg);
+    }
+
+    to {
+        left: 0;
+        background: red;
+        transform: rotate(360deg);
+    }
+
+}
